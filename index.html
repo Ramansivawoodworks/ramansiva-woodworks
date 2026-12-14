@@ -4,71 +4,153 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAMAN SIVA WOODWORKS</title>
+<title>Ramansiva Woodworks</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial;background:#f7f5f0;color:#30251d}
-header{background:#30251d;color:white;text-align:center;padding:35px}
-header h1{letter-spacing:3px}
-header p{color:#d8b58a;margin-top:10px}
-nav{background:#49372a;padding:15px;text-align:center}
-nav a{color:white;text-decoration:none;margin:10px}
-.hero{text-align:center;padding:40px 15px}
-.products{padding:25px 15px;max-width:1000px;margin:auto}
-.products h2{text-align:center;margin-bottom:25px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:#f8f4ed;color:#302016}
+header{background:#24150e;color:#fff;text-align:center;padding:28px 15px}
+.logo{font-size:35px;font-weight:bold;letter-spacing:3px;color:#e4bd7b}
+header p{color:#e8d5b6;font-size:12px;letter-spacing:3px;margin-top:8px}
+nav{background:#39251a;padding:15px;text-align:center;position:sticky;top:0;z-index:5}
+nav a{color:white;text-decoration:none;margin:0 12px;font-size:13px}
+.hero{min-height:390px;background:linear-gradient(90deg,rgba(25,14,8,.9),rgba(25,14,8,.25)),url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1400') center/cover;display:flex;align-items:center;padding:35px;color:white}
+.hero h1{font-size:42px;max-width:550px;color:#f1d29b}
+.hero p{margin:18px 0;line-height:1.8}
+.btn{display:inline-block;background:#bd9251;color:#20140c;padding:13px 22px;text-decoration:none;border-radius:3px;font-weight:bold;margin:5px}
+section{padding:55px 18px;max-width:1100px;margin:auto}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{font-size:30px;color:#5a3821}
+.heading p{color:#806b56;margin-top:10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:white;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:20px;box-shadow:0 3px 12px #0001}
-.photo{background:#e8dfd2;padding:40px;font-size:55px}
-.card h3{margin:18px}
-button{background:#168b50;color:white;border:0;padding:13px 20px;border-radius:7px}
-.about{background:#30251d;color:white;text-align:center;padding:40px;margin-top:30px}
-footer{background:#201912;color:white;text-align:center;padding:25px;line-height:2}
+.card{background:white;border:1px solid #e4d8c8;box-shadow:0 5px 18px #4b301014}
+.card img{width:100%;height:190px;object-fit:cover}
+.card-content{padding:18px}
+.card h3{color:#55351f;margin-bottom:9px}
+.card p{font-family:Arial,sans-serif;font-size:13px;color:#76685b;line-height:1.6}
+.about{background:#eadfce;text-align:center;padding:50px 20px;line-height:1.9}
+.contact{background:#2b1b12;color:white;text-align:center;padding:55px 20px}
+.contact h2{color:#e4bd7b;font-size:30px;margin-bottom:20px}
+.contact p{margin:12px}
+footer{background:#160e09;color:#cbb99f;text-align:center;padding:20px;font-size:12px}
+@media(max-width:600px){
+.hero{min-height:350px}
+.hero h1{font-size:32px}
+nav a{margin:0 6px;font-size:12px}
+.logo{font-size:27px}
+}
 </style>
 </head>
 <body>
+
 <header>
-<h1>RAMAN SIVA</h1>
+<div class="logo">RAMANSIVA</div>
 <h2>WOODWORKS</h2>
-<p>Quality Wooden Craftsmanship</p>
+<p>CRAFTING QUALITY. CREATING ELEGANCE.</p>
 </header>
+
 <nav>
-<a href="#home">Home</a>
-<a href="#products">Products</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
+<a href="#home">HOME</a>
+<a href="#products">PRODUCTS</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
 </nav>
-<section class="hero" id="home">
-<h2>Welcome to Raman Siva Woodworks</h2>
-<p>Beautiful Wooden Furniture Made With Care.</p>
-</section>
-<section class="products" id="products">
-<h2>OUR PRODUCTS</h2>
+
+<div class="hero" id="home">
+<div>
+<h1>Beautiful Woodwork. Timeless Elegance.</h1>
+<p>Premium wooden furniture crafted with care, quality and traditional workmanship.</p>
+<a class="btn" href="#products">EXPLORE PRODUCTS</a>
+<a class="btn" href="https://wa.me/919025926524">WHATSAPP US</a>
+</div>
+</div>
+
+<section id="products">
+<div class="heading">
+<h2>OUR WOODEN COLLECTION</h2>
+<p>Quality Woodwork Made With Care</p>
+</div>
+
 <div class="grid">
-<div class="card"><div class="photo">🛏️</div><h3>Wooden Bed</h3><button onclick="order('Wooden Bed')">WhatsApp Order</button></div>
-<div class="card"><div class="photo">🗄️</div><h3>Wooden Beero</h3><button onclick="order('Wooden Beero')">WhatsApp Order</button></div>
-<div class="card"><div class="photo">🪑</div><h3>Wooden Chair</h3><button onclick="order('Wooden Chair')">WhatsApp Order</button></div>
-<div class="card"><div class="photo">🪵</div><h3>Wooden Table</h3><button onclick="order('Wooden Table')">WhatsApp Order</button></div>
-<div class="card"><div class="photo">🚪</div><h3>Wooden Door</h3><button onclick="order('Wooden Door')">WhatsApp Order</button></div>
-<div class="card"><div class="photo">🪟</div><h3>Wooden Window</h3><button onclick="order('Wooden Window')">WhatsApp Order</button></div>
-<div class="card"><div class="photo">🏠</div><h3>Door Frame</h3><button onclick="order('Door Frame')">WhatsApp Order</button></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700" alt="Wooden Bed">
+<div class="card-content">
+<h3>Royal Wooden Bed</h3>
+<p>Beautifully crafted wooden beds with elegant traditional designs.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=700" alt="Wooden Bureau">
+<div class="card-content">
+<h3>Wooden Bureau</h3>
+<p>Strong and stylish wooden storage furniture.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=700" alt="Wooden Chair">
+<div class="card-content">
+<h3>Wooden Chair</h3>
+<p>Elegant wooden chairs with quality finishing.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=700" alt="Wooden Table">
+<div class="card-content">
+<h3>Wooden Table</h3>
+<p>Beautiful wooden tables for everyday use.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="Wooden Window">
+<div class="card-content">
+<h3>Wooden Window</h3>
+<p>Quality wooden window frames and designs.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=700" alt="Wooden Door">
+<div class="card-content">
+<h3>Wooden Door Frame</h3>
+<p>Strong and elegant wooden door frames.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594620302200-9a762244a156?w=700" alt="Plywood Shelf">
+<div class="card-content">
+<h3>Plywood Shelf</h3>
+<p>Useful plywood shelves made with neat finishing.</p>
+</div>
+</div>
+
 </div>
 </section>
-<section class="about" id="about">
-<h2>ABOUT US</h2>
-<p>Quality wooden furniture made with care.</p>
-</section>
-<footer id="contact">
-<h3>RAMAN SIVA WOODWORKS</h3>
-<p>Thalaiyuthu, Tirunelveli</p>
-<p>Near Railway Station</p>
-<p>Phone: 8012996625</p>
+
+<div class="about" id="about">
+<h2>ABOUT RAMANSIVA WOODWORKS</h2>
+<p>We create quality wooden furniture and plywood products with care and craftsmanship. Our aim is to bring beauty, strength and elegance to every product.</p>
+<p><b>CRAFTING QUALITY. CREATING ELEGANCE.</b></p>
+</div>
+
+<div class="contact" id="contact">
+<h2>CONTACT US</h2>
+<p>RAMANSIVA WOODWORKS</p>
+<p>Tirunelveli, Thalaiyuthu, Near Railway Station</p>
+<p>Call: 8012996625</p>
+<a class="btn" href="tel:+918012996625">CALL NOW</a>
+<a class="btn" href="https://wa.me/919025926524">WHATSAPP ORDER</a>
+</div>
+
+<footer>
+<p>© 2026 RAMANSIVA WOODWORKS</p>
+<p>CRAFTING QUALITY. CREATING ELEGANCE.</p>
 </footer>
-<script>
-function order(product){
-const phone="918012996625";
-const message="Hello Raman Siva Woodworks! I am interested in "+product+". Please share the details.";
-window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
-}
-</script>
+
 </body>
 </html>
+
