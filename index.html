@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAMAN SIVA WOODWORKS</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#f7f5f0;color:#30251d}
+header{background:#30251d;color:white;text-align:center;padding:35px}
+header h1{letter-spacing:3px}
+header p{color:#d8b58a;margin-top:10px}
+nav{background:#49372a;padding:15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px}
+.hero{text-align:center;padding:40px 15px}
+.products{padding:25px 15px;max-width:1000px;margin:auto}
+.products h2{text-align:center;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:20px;box-shadow:0 3px 12px #0001}
+.photo{background:#e8dfd2;padding:40px;font-size:55px}
+.card h3{margin:18px}
+button{background:#168b50;color:white;border:0;padding:13px 20px;border-radius:7px}
+.about{background:#30251d;color:white;text-align:center;padding:40px;margin-top:30px}
+footer{background:#201912;color:white;text-align:center;padding:25px;line-height:2}
+</style>
+</head>
+<body>
+<header>
+<h1>RAMAN SIVA</h1>
+<h2>WOODWORKS</h2>
+<p>Quality Wooden Craftsmanship</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+<section class="hero" id="home">
+<h2>Welcome to Raman Siva Woodworks</h2>
+<p>Beautiful Wooden Furniture Made With Care.</p>
+</section>
+<section class="products" id="products">
+<h2>OUR PRODUCTS</h2>
+<div class="grid">
+<div class="card"><div class="photo">🛏️</div><h3>Wooden Bed</h3><button onclick="order('Wooden Bed')">WhatsApp Order</button></div>
+<div class="card"><div class="photo">🗄️</div><h3>Wooden Beero</h3><button onclick="order('Wooden Beero')">WhatsApp Order</button></div>
+<div class="card"><div class="photo">🪑</div><h3>Wooden Chair</h3><button onclick="order('Wooden Chair')">WhatsApp Order</button></div>
+<div class="card"><div class="photo">🪵</div><h3>Wooden Table</h3><button onclick="order('Wooden Table')">WhatsApp Order</button></div>
+<div class="card"><div class="photo">🚪</div><h3>Wooden Door</h3><button onclick="order('Wooden Door')">WhatsApp Order</button></div>
+<div class="card"><div class="photo">🪟</div><h3>Wooden Window</h3><button onclick="order('Wooden Window')">WhatsApp Order</button></div>
+<div class="card"><div class="photo">🏠</div><h3>Door Frame</h3><button onclick="order('Door Frame')">WhatsApp Order</button></div>
+</div>
+</section>
+<section class="about" id="about">
+<h2>ABOUT US</h2>
+<p>Quality wooden furniture made with care.</p>
+</section>
+<footer id="contact">
+<h3>RAMAN SIVA WOODWORKS</h3>
+<p>Thalaiyuthu, Tirunelveli</p>
+<p>Near Railway Station</p>
+<p>Phone: 8012996625</p>
+</footer>
+<script>
+function order(product){
+const phone="918012996625";
+const message="Hello Raman Siva Woodworks! I am interested in "+product+". Please share the details.";
+window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+</body>
+</html>
